@@ -16,5 +16,5 @@
 **Luis Felipe Ariza Vesga** (lfarizav@unal.edu.co)
 
 # Descripción
-<img width="661" alt="image" src="https://github.com/Colombia-OpeinInfra-User-Group/Jenkins/assets/37485438/7d9df857-57b0-4447-a0e1-0983f16e1341">
+<img width="661" alt="image" src="https://github.com/Colombia-OpeinInfra-User-Group/Jenkins/assets/37485438/ca74e927-b16d-4a0d-a60b-84af69b4bbaa">
 
