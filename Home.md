@@ -16,6 +16,7 @@
 **Luis Felipe Ariza Vesga** (lfarizav@unal.edu.co)
 
 # Descripción
+El siguiente tutorial explica brevemente la instalacion de Jenkins dentro de un cluster de kubernetes instalado en una maquina virtual. Recuerde que este tutorial solo esta dedicado para realizar pruebas de instalacion de Jenkins y no funciona bien en produccion. Si desea intalar Jenkins en produccion debes actualizar las cuotas de procesamiento y memoria y ademas definir la instalacion de kubernetes en un un baremetal.
 <img width="661" alt="image" src="https://github.com/Colombia-OpeinInfra-User-Group/Jenkins/assets/37485438/de67582c-d6a5-4109-aea0-e7ea19d2ad5e">
 
 # Configuracion del archivo YAML 
